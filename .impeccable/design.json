@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T06:08:00-03:00",
+  "title": "Design System: Viking Group Argentina",
+  "extensions": {
+    "colorMeta": {
+      "deep-marine-navy": {
+        "role": "primary",
+        "displayName": "Deep Marine Navy",
+        "canonical": "#0F294A",
+        "tonalRamp": [
+          "oklch(17% 0.045 252)",
+          "oklch(24% 0.065 252)",
+          "oklch(29% 0.075 252)",
+          "oklch(38% 0.085 252)",
+          "oklch(50% 0.080 252)",
+          "oklch(66% 0.060 252)",
+          "oklch(82% 0.032 252)",
+          "oklch(94% 0.012 252)"
+        ]
+      },
+      "deep-harbor-navy": {
+        "role": "primary",
+        "displayName": "Deep Harbor Navy",
+        "canonical": "#091B33",
+        "tonalRamp": [
+          "oklch(14% 0.040 253)",
+          "oklch(21% 0.055 253)",
+          "oklch(28% 0.065 253)",
+          "oklch(38% 0.070 253)",
+          "oklch(50% 0.065 253)",
+          "oklch(65% 0.048 253)",
+          "oklch(81% 0.025 253)",
+          "oklch(94% 0.010 253)"
+        ]
+      },
+      "cta-amber": {
+        "role": "secondary",
+        "displayName": "CTA Amber",
+        "canonical": "#B45309",
+        "tonalRamp": [
+          "oklch(20% 0.060 58)",
+          "oklch(34% 0.100 58)",
+          "oklch(48% 0.135 58)",
+          "oklch(56% 0.150 58)",
+          "oklch(66% 0.140 60)",
+          "oklch(78% 0.105 64)",
+          "oklch(88% 0.055 68)",
+          "oklch(96% 0.020 72)"
+        ]
+      },
+      "signal-beacon-amber": {
+        "role": "secondary",
+        "displayName": "Signal Beacon Amber",
+        "canonical": "#F59E0B",
+        "tonalRamp": [
+          "oklch(26% 0.075 72)",
+          "oklch(40% 0.115 72)",
+          "oklch(55% 0.150 72)",
+          "oklch(68% 0.175 72)",
+          "oklch(77% 0.171 70)",
+          "oklch(84% 0.135 76)",
+          "oklch(91% 0.080 80)",
+          "oklch(97% 0.028 84)"
+        ]
+      },
+      "polaris-crimson": {
+        "role": "secondary",
+        "displayName": "Polaris Crimson",
+        "canonical": "#C8102E",
+        "tonalRamp": [
+          "oklch(20% 0.085 22)",
+          "oklch(32% 0.140 22)",
+          "oklch(45% 0.185 22)",
+          "oklch(52% 0.210 22)",
+          "oklch(63% 0.180 22)",
+          "oklch(75% 0.125 22)",
+          "oklch(86% 0.065 22)",
+          "oklch(95% 0.022 22)"
+        ]
+      },
+      "hull-carbon": {
+        "role": "neutral",
+        "displayName": "Hull Carbon",
+        "canonical": "#0B0F14",
+        "tonalRamp": [
+          "oklch(14% 0.012 248)",
+          "oklch(20% 0.015 248)",
+          "oklch(28% 0.016 248)",
+          "oklch(40% 0.015 248)",
+          "oklch(54% 0.014 248)",
+          "oklch(69% 0.012 248)",
+          "oklch(84% 0.008 248)",
+          "oklch(96% 0.004 248)"
+        ]
+      },
+      "carbon-chassis": {
+        "role": "neutral",
+        "displayName": "Carbon Chassis",
+        "canonical": "#111822",
+        "tonalRamp": [
+          "oklch(16% 0.018 250)",
+          "oklch(21% 0.022 250)",
+          "oklch(30% 0.022 250)",
+          "oklch(42% 0.020 250)",
+          "oklch(56% 0.018 250)",
+          "oklch(71% 0.014 250)",
+          "oklch(85% 0.009 250)",
+          "oklch(96% 0.004 250)"
+        ]
+      },
+      "technical-deck-white": {
+        "role": "neutral",
+        "displayName": "Technical Deck White",
+        "canonical": "#F8FAFC",
+        "tonalRamp": [
+          "oklch(22% 0.015 248)",
+          "oklch(34% 0.015 248)",
+          "oklch(48% 0.014 248)",
+          "oklch(62% 0.012 248)",
+          "oklch(75% 0.010 248)",
+          "oklch(87% 0.007 248)",
+          "oklch(94% 0.005 248)",
+          "oklch(98.5% 0.003 248)"
+        ]
+      },
+      "pure-studio-white": {
+        "role": "neutral",
+        "displayName": "Pure Studio White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(20% 0 0)",
+          "oklch(32% 0 0)",
+          "oklch(46% 0 0)",
+          "oklch(60% 0 0)",
+          "oklch(74% 0 0)",
+          "oklch(86% 0 0)",
+          "oklch(94% 0 0)",
+          "oklch(100% 0 0)"
+        ]
+      },
+      "slate-spec": {
+        "role": "neutral",
+        "displayName": "Slate Spec",
+        "canonical": "#475569",
+        "tonalRamp": [
+          "oklch(20% 0.020 252)",
+          "oklch(32% 0.025 252)",
+          "oklch(45% 0.028 252)",
+          "oklch(56% 0.024 252)",
+          "oklch(68% 0.020 252)",
+          "oklch(80% 0.014 252)",
+          "oklch(90% 0.008 252)",
+          "oklch(97% 0.004 252)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Full-bleed Hero division headlines only." },
+      "headline": { "displayName": "Headline", "purpose": "Primary architectural section headings without floating eyebrows." },
+      "title": { "displayName": "Title", "purpose": "Model names, Bento division headers, drawer titles, and Instagram handles." },
+      "body": { "displayName": "Body", "purpose": "Editorial descriptions, heritage copy, and specification summaries (65-75ch)." },
+      "label": { "displayName": "Label", "purpose": "12px minimum floor for uppercase buttons, badges, form labels, captions, and tabular spec chips." }
+    },
+    "shadows": [
+      { "name": "card-resting", "value": "0 1px 2px rgba(11, 15, 20, 0.04)", "purpose": "Subtle optical separation on resting white catalog cards." },
+      { "name": "card-hover", "value": "0 14px 32px rgba(11, 15, 20, 0.10)", "purpose": "Directional elevation revealed on desktop catalog card hover." },
+      { "name": "overlay-panel", "value": "0 25px 50px -12px rgba(0, 0, 0, 0.25)", "purpose": "Depth separation for Hero search router, Product Drawer, Comparator Modal, and Compare Tray." }
+    ],
+    "motion": [
+      { "name": "ease-industrial", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Unified deceleration curve for fine-pointer card zoom and minimalist scrim reveal." },
+      { "name": "duration-zoom", "value": "600ms", "purpose": "Smooth desktop hover zoom (scale 1.06) gated by pointer:fine." },
+      { "name": "duration-reveal", "value": "380ms", "purpose": "Minimalist summary scrim fade without duplicating footer buttons." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" },
+      { "name": "container-max", "value": "1400px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Amber CTA Button (WCAG AA)",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "WCAG AA verified (5.02:1) conversion CTA reserved for WhatsApp quoting and hero action.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg><span>Cotizar por WhatsApp</span></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; background: var(--color-cta-amber, #B45309); color: #FFFFFF; border: 0; border-radius: 0; padding: 12px 20px; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; cursor: pointer; transition: background-color 180ms cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-primary:hover { background: #92400E; } .ds-btn-primary:focus-visible { outline: 2px solid #F59E0B; outline-offset: 2px; }"
+    },
+    {
+      "name": "Institutional Navy Button",
+      "kind": "button",
+      "refersTo": "button-navy",
+      "description": "Secondary maritime action button for brochures, comparison, and official IG directory.",
+      "html": "<button class=\"ds-btn-navy\" type=\"button\"><span>Ver las 7 Cuentas Oficiales</span></button>",
+      "css": ".ds-btn-navy { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; background: var(--color-navy, #0F294A); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.2); border-radius: 0; padding: 12px 20px; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; cursor: pointer; transition: background-color 180ms ease; } .ds-btn-navy:hover { background: #163B68; } .ds-btn-navy:focus-visible { outline: 2px solid #F59E0B; outline-offset: 2px; }"
+    },
+    {
+      "name": "Intent Command Search Input",
+      "kind": "input",
+      "refersTo": "input-command",
+      "description": "Accessible search form in the Hero routing intent to models and specialist Instagram accounts.",
+      "html": "<form class=\"ds-search-bar\" role=\"search\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#0F294A\" stroke-width=\"2\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/></svg><input class=\"ds-search-input\" type=\"text\" placeholder=\"Buscá modelo, potencia o rubro: Polaris RZR, Mercury 4T, 729 kVA...\" /><button class=\"ds-search-submit\" type=\"submit\">Buscar</button></form>",
+      "css": ".ds-search-bar { display: flex; align-items: center; background: #FFFFFF; border-radius: 0; padding-left: 14px; transition: box-shadow 180ms ease; } .ds-search-bar:focus-within { box-shadow: 0 0 0 2px #F59E0B; } .ds-search-input { flex: 1; min-height: 48px; border: 0; background: transparent; padding: 12px; font-family: Inter, system-ui, sans-serif; font-size: 14px; color: #0B0F14; outline: none; } .ds-search-input::placeholder { color: #475569; } .ds-search-submit { min-height: 48px; background: #0F294A; color: #FFFFFF; border: 0; padding: 0 22px; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; transition: background-color 180ms ease; } .ds-search-submit:hover { background: #163B68; }"
+    },
+    {
+      "name": "Technical Telemetry Spec Chip",
+      "kind": "chip",
+      "refersTo": "chip-spec",
+      "description": "12px tabular-numeral badge highlighting HP, cc, kVA, or drivetrain on catalog cards.",
+      "html": "<div class=\"ds-chip-row\"><span class=\"ds-chip-spec\">225 HP</span><span class=\"ds-chip-spec\">1997 cc</span><span class=\"ds-chip-spec\">4WD / Lock</span></div>",
+      "css": ".ds-chip-row { display: flex; flex-wrap: wrap; gap: 6px; } .ds-chip-spec { display: inline-block; background: #F8FAFC; border: 1px solid #E2E8F0; color: #475569; padding: 3px 8px; font-family: Inter, system-ui, sans-serif; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; border-radius: 0; }"
+    },
+    {
+      "name": "Showroom Product Card (Minimalist Hover)",
+      "kind": "card",
+      "refersTo": "card-catalog",
+      "description": "Flat-at-rest unit card with fine-pointer zoom, minimalist summary scrim, 1-click PDF badge, Compare toggle, and AA WhatsApp CTA.",
+      "html": "<article class=\"ds-product-card\"><div class=\"ds-product-stage\"><div class=\"ds-product-badges\"><span class=\"ds-badge-brand\">GENERAC</span><span class=\"ds-badge-cat\">INDUSTRIALES</span></div><div class=\"ds-product-scrim\"><p class=\"ds-scrim-sub\">GENERAC · INDUSTRIALES A GAS</p><p class=\"ds-scrim-copy\">Grupo electrógeno trifásico 300 kVA a 1500 RPM con cabina premium insonorizada.</p><span class=\"ds-scrim-link\">Abrir ficha técnica completa →</span></div></div><div class=\"ds-product-body\"><div class=\"ds-product-head\"><h3 class=\"ds-product-title\">SG 240 (300 kVA)</h3><span class=\"ds-pdf-pill\">PDF</span></div><div class=\"ds-product-footer\"><button class=\"ds-btn-compare\" type=\"button\">Comparar</button><button class=\"ds-btn-wa\" type=\"button\">Cotizar</button></div></div></article>",
+      "css": ".ds-product-card { width: 300px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 0; overflow: hidden; box-shadow: 0 1px 2px rgba(11,15,20,0.04); transition: border-color 280ms ease, box-shadow 280ms ease; font-family: Inter, system-ui, sans-serif; } .ds-product-card:hover { border-color: rgba(15,41,74,0.5); box-shadow: 0 14px 32px rgba(11,15,20,0.10); } .ds-product-stage { position: relative; height: 185px; background: linear-gradient(135deg, #161E29, #0B0F14); overflow: hidden; } .ds-product-badges { position: absolute; top: 12px; left: 12px; right: 12px; display: flex; justify-content: space-between; transition: opacity 260ms ease; } .ds-product-card:hover .ds-product-badges { opacity: 0; } .ds-badge-brand { background: rgba(11,15,20,0.92); color: #FFF; font-size: 12px; font-weight: 700; padding: 2px 8px; } .ds-badge-cat { background: #FFF; color: #0F294A; font-size: 12px; font-weight: 600; padding: 2px 8px; } .ds-product-scrim { position: absolute; inset: 0; padding: 14px; display: flex; flex-direction: column; justify-content: flex-end; background: linear-gradient(180deg, rgba(11,15,20,0.22) 0%, rgba(15,41,74,0.88) 52%, rgba(11,15,20,0.96) 100%); opacity: 0; transition: opacity 380ms cubic-bezier(0.22,1,0.36,1); } .ds-product-card:hover .ds-product-scrim { opacity: 1; } .ds-scrim-sub { margin: 0; color: #F59E0B; font-size: 12px; font-weight: 700; } .ds-scrim-copy { margin: 6px 0 8px; color: #F1F5F9; font-size: 12px; line-height: 1.45; } .ds-scrim-link { color: #FFF; font-size: 12px; font-weight: 700; text-decoration: underline; } .ds-product-body { padding: 14px; } .ds-product-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; } .ds-product-title { margin: 0; font-family: 'Barlow Condensed', system-ui, sans-serif; font-size: 20px; font-weight: 800; color: #0B0F14; } .ds-pdf-pill { background: #0F294A; color: #FFF; font-size: 12px; font-weight: 700; padding: 2px 8px; } .ds-product-footer { margin-top: 12px; display: flex; justify-content: space-between; gap: 8px; padding-top: 10px; border-top: 1px solid #E2E8F0; } .ds-btn-compare { min-height: 36px; background: #FFF; border: 1px solid #E2E8F0; color: #0B0F14; padding: 0 10px; font-size: 12px; font-weight: 600; cursor: pointer; } .ds-btn-wa { min-height: 36px; background: #B45309; color: #FFF; border: 0; padding: 0 14px; font-size: 12px; font-weight: 700; text-transform: uppercase; cursor: pointer; } .ds-btn-wa:hover { background: #92400E; }"
+    },
+    {
+      "name": "Instagram Channel Routing Card",
+      "kind": "custom",
+      "refersTo": "card-ecosystem",
+      "description": "Carbon-dark official Instagram unit card upgrading to Navy + 2px Signal Amber border when matched.",
+      "html": "<article class=\"ds-ig-card\"><div class=\"ds-ig-top\"><span class=\"ds-ig-handle\">@semirrigidosviking</span><span class=\"ds-ig-badge\">Canal Principal</span></div><h3 class=\"ds-ig-name\">SEMIRRIGIDOS VIKING</h3><p class=\"ds-ig-meta\">3.157 pub. · 1.351 seg. · Astillero &amp; Fabricación Nacional</p><p class=\"ds-ig-desc\">Astillero, fabricación y venta directa de semirrígidos en Pío Díaz 593, Sáenz Peña.</p><a class=\"ds-ig-cta\" href=\"#\">Abrir @semirrigidosviking</a></article>",
+      "css": ".ds-ig-card { max-width: 380px; background: #0F294A; border: 2px solid #F59E0B; padding: 18px; color: #FFFFFF; font-family: Inter, system-ui, sans-serif; border-radius: 0; } .ds-ig-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; } .ds-ig-handle { background: rgba(11,15,20,0.92); border: 1px solid rgba(255,255,255,0.2); padding: 4px 10px; font-size: 12px; font-weight: 700; } .ds-ig-badge { background: #B45309; color: #FFF; padding: 4px 10px; font-size: 12px; font-weight: 700; text-transform: uppercase; } .ds-ig-name { margin: 12px 0 4px; font-family: 'Barlow Condensed', system-ui, sans-serif; font-size: 24px; font-weight: 800; } .ds-ig-meta { margin: 0; font-size: 12px; color: #E2E8F0; font-variant-numeric: tabular-nums; } .ds-ig-desc { margin: 10px 0 16px; font-size: 13px; color: #E2E8F0; line-height: 1.5; } .ds-ig-cta { display: inline-block; min-height: 38px; line-height: 38px; background: #B45309; color: #FFF; text-decoration: none; padding: 0 14px; font-size: 12px; font-weight: 700; text-transform: uppercase; } .ds-ig-cta:hover { background: #92400E; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Engineering Showroom",
+    "overview": "Viking Group Argentina's interface behaves like a flagship powersports, marine propulsion, and shipyard engineering showroom—modeled after the mechanical discipline of official Polaris, Mercury Marine, and BRP technical publications. Full-bleed action and studio photography carry the emotional weight, while crisp architectural white (#F8FAFC) and dark hull-carbon (#0B0F14) bands alternate to separate deep catalog inspection from brand authority, ecosystem routing, and conversion.\n\nRather than softening the industrial subject with decorative gradients, floating pills, or translucent blur cards, every surface is sharp-cornered (0px), structured by 1px hairline seams, and engineered to WCAG 2.1 AA contrast and keyboard standards for both recreational buyers and B2B procurement engineers evaluating factory specification PDFs.",
+    "keyCharacteristics": [
+      "High-contrast light/dark architectural band rhythm alternating Technical Deck White and Hull Carbon around Deep Marine Navy anchor zones.",
+      "Zero-radius precision geometry (0px) across buttons, cards, inputs, drawers, and spec chips—signaling factory hardware rather than generic consumer SaaS.",
+      "Condensed industrial display headlines (Barlow Condensed, balanced wrapping) paired with tabular technical prose (Inter with tabular-nums and 12px strict minimum UI floor).",
+      "Flat surfaces at rest with purposeful state elevation (cubic-bezier(0.22, 1, 0.36, 1) fine-pointer hover zoom, minimalist summary scrim without footer duplication, and soft lift shadow).",
+      "Explicit rejection of purple/neon gradients, decorative glassmorphism, eyebrow labels above headings, and emoji icons."
+    ],
+    "rules": [
+      {
+        "name": "The Rationed Signal Rule",
+        "body": "CTA Amber (#B45309) and Signal Beacon Amber (#F59E0B) occupy less than 10% of any viewport, strictly split by polarity: #B45309 carries white button text, while #F59E0B carries dark-ground icons, borders, and focus rings.",
+        "section": "colors"
+      },
+      {
+        "name": "The Studio Cutout Floor Rule",
+        "body": "Product photography with transparent PNG backgrounds or white factory studio backdrops always sits on Pure Studio White (#FFFFFF) with object-fit: contain (evaluated per image across multi-angle galleries), while full-bleed action photography sits on Hull Carbon (#0B0F14) with object-fit: cover.",
+        "section": "colors"
+      },
+      {
+        "name": "The Direct Heading Rule",
+        "body": "Never place decorative uppercase eyebrows or section numbers (01 / 02) above section headings; the condensed display h2 carries its own hierarchy, paired on the right with dynamically derived tabular telemetry or filter controls.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Spec Rule",
+        "body": "Every numeric telemetry value—horsepower, displacement, kVA, weight, phone numbers, counts, and social metrics—applies font-variant-numeric: tabular-nums.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Cards, filter strips, and stat panels stay flat at rest with 1px hairline borders; drop shadows appear only on state elevation or open overlays.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Zero-Halo Rule",
+        "body": "Never apply zero-offset neon glows or 0 0 0 1px colored ring shadows on cards; active selection uses crisp border-2 border-amber-signal or native 2px :focus-visible outlines.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do consume @theme semantic CSS tokens exclusively across all components rather than raw arbitrary hex strings.",
+      "Do preserve WCAG 2.1 AA contrast (>= 4.5:1) everywhere—using #B45309 for white-text amber CTAs and #F59E0B only on dark carbon/navy grounds.",
+      "Do maintain a strict 12px (text-xs) minimum font size across badges, captions, and legal metadata, with tabular-nums on all numeric telemetry.",
+      "Do keep corners sharp (0px), enforce min-h-[44px] mobile touch targets, and gate hover-only effects behind @media (hover: hover) and (pointer: fine).",
+      "Do trap keyboard focus, mark background content inert, and restore focus on every modal dialog (ProductDrawer, CompareModal)."
+    ],
+    "donts": [
+      "Don't place white text on #D97706 or #F59E0B, or dim readable text containers with opacity-55.",
+      "Don't strip :focus-visible outlines with focus:outline-none on standalone inputs or ship auto-rotating carousels without an explicit Pause button and prefers-reduced-motion guard.",
+      "Don't duplicate card footer buttons inside hover overlays or mount floating FABs that cover interactive card CTAs.",
+      "Don't introduce purple/neon gradients, rounded pill buttons, eyebrow labels above headings, 10px badges, or Unicode emoji icons.",
+      "Don't leave permanent will-change: transform on idle grid items or inline heavy detail datasets into the initial JS entry bundle."
+    ]
+  }
+}

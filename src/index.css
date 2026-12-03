@@ -1,0 +1,195 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Brand & Architectural Palette — 100% normative source of truth */
+  --color-technical-white: #F8FAFC;
+  --color-studio-white: #FFFFFF;
+  --color-carbon: #0B0F14;
+  --color-carbon-elevated: #111822;
+  --color-carbon-footer: #090D12;
+  --color-carbon-media: #161E29;
+  --color-navy: #0F294A;
+  --color-navy-deep: #091B33;
+  --color-navy-hover: #163B68;
+  --color-hairline: #E2E8F0;
+  --color-slate-spec: #475569;
+  --color-slate-muted: #94A3B8;
+
+  /* WCAG AA Verified Signal Accents */
+  --color-cta-amber: #B45309;        /* 5.02:1 with #FFFFFF white text (AA Pass) */
+  --color-cta-amber-hover: #92400E;  /* 6.69:1 with #FFFFFF white text (AA Pass) */
+  --color-amber-signal: #F59E0B;     /* 7.87:1 on #0B0F14 & 6.00:1 on #0F294A (AA/AAA Pass) */
+  --color-polaris-red: #C8102E;
+}
+
+:root {
+  color-scheme: light;
+  --ease-industrial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+html {
+  font-family: var(--font-sans);
+  background-color: var(--color-technical-white);
+  color: var(--color-carbon);
+}
+
+/* Native dark form popups & controls on dark carbon sections */
+.surface-dark {
+  color-scheme: dark;
+}
+
+/* Precision scrollbar using documented Navy & Carbon tokens */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-carbon);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-navy);
+  border: 2px solid var(--color-carbon);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-cta-amber);
+}
+
+/* Typography helpers */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Minimalist desktop hover micro-interaction gated by fine pointer capability */
+.viking-card-media {
+  transition: transform 600ms var(--ease-industrial);
+}
+
+.viking-card-scrim {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 380ms var(--ease-industrial);
+}
+
+.viking-card-reveal {
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 340ms var(--ease-industrial),
+    transform 440ms var(--ease-industrial);
+}
+
+.viking-card-badges {
+  transition: opacity 280ms var(--ease-industrial);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .viking-card:hover .viking-card-media {
+    transform: scale(1.06);
+  }
+
+  .viking-card:hover .viking-card-scrim {
+    opacity: 1;
+  }
+
+  .viking-card:hover .viking-card-reveal {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .viking-card:hover .viking-card-badges {
+    opacity: 0;
+  }
+
+  .bento-tile:hover .bento-img {
+    transform: scale(1.05);
+  }
+}
+
+/* Bento card zoom — no permanent will-change at rest */
+.bento-img {
+  transition: transform 700ms var(--ease-industrial);
+}
+
+/* Mobile horizontal scroll strip fade cue */
+.scroll-rail-fade {
+  -webkit-mask-image: linear-gradient(to right, var(--color-carbon) 0%, var(--color-carbon) 88%, transparent 100%);
+  mask-image: linear-gradient(to right, var(--color-carbon) 0%, var(--color-carbon) 88%, transparent 100%);
+}
+
+@media (min-width: 1024px) {
+  .scroll-rail-fade {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+/* Subtle section panel entrance */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-panel-in {
+  animation: fadeSlideUp 280ms var(--ease-industrial) both;
+}
+
+/* Accessible focus indicator in @layer base so intentional focus-within wrappers work cleanly */
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-amber-signal);
+    outline-offset: 2px;
+  }
+}
+
+/* Complete reduced-motion protection preserving instant state clarity */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  .viking-card-media,
+  .viking-card-scrim,
+  .viking-card-reveal,
+  .viking-card-badges,
+  .bento-img,
+  .hero-slide-img,
+  .ig-card-img {
+    transition-duration: 0.01ms !important;
+    transform: none !important;
+  }
+
+  .animate-panel-in {
+    animation: none !important;
+  }
+}
+
+/* Clean print support for B2B technical sheets */
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+}
