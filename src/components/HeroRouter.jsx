@@ -491,7 +491,7 @@ export default function HeroRouter({
             </button>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-2.5">
             {HERO_SLIDES.map((slide, idx) => {
               const active = idx === activeSlideIdx;
               return (
@@ -503,21 +503,21 @@ export default function HeroRouter({
                     setActiveSlideIdx(idx);
                     setIsAutoPaused(true);
                   }}
-                  className={`min-h-[60px] rounded-xl text-left px-4 py-3 border transition-colors cursor-pointer ${
+                  className={`min-h-[60px] rounded-xl text-left px-3 py-2.5 sm:px-4 sm:py-3 border transition-colors cursor-pointer ${
                     active
                       ? 'bg-navy/95 border-amber-signal text-studio-white'
                       : 'bg-carbon/75 border-studio-white/15 text-slate-200 hover:border-studio-white/35 hover:text-studio-white'
                   }`}
                 >
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="font-display text-base sm:text-lg font-bold uppercase tracking-wider">
+                  <div className="flex items-center justify-between gap-1.5">
+                    <span className="font-display text-sm sm:text-lg font-bold uppercase tracking-wider truncate">
                       {slide.label}
                     </span>
                     <span className="text-xs font-semibold tabular-nums text-amber-signal shrink-0">
                       {slideStats[slide.id]}
                     </span>
                   </div>
-                  <p className="mt-1 text-xs text-slate-200 leading-snug">{slide.tagline}</p>
+                  <p className="mt-1 text-xs text-slate-200 leading-snug line-clamp-2">{slide.tagline}</p>
                 </button>
               );
             })}

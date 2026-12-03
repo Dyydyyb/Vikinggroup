@@ -23,36 +23,38 @@ export default function HeritageSection({ onJumpToCatalog }) {
   return (
     <section
       id="nosotros"
-      className="py-16 lg:py-24 bg-technical-white border-t border-hairline scroll-mt-20 lg:scroll-mt-32"
+      className="py-10 sm:py-16 lg:py-24 bg-technical-white border-t border-hairline scroll-mt-20 lg:scroll-mt-32"
     >
       <div className="max-w-[1536px] mx-auto px-4 sm:px-6 lg:px-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-10 lg:gap-12 items-start">
           {/* Left Editorial Narrative */}
           <div className="lg:col-span-6">
-            <h2 className="font-display text-4xl sm:text-5xl font-extrabold uppercase tracking-[-0.015em] text-carbon leading-[0.98] text-balance">
+            <h2 className="font-display text-3xl sm:text-5xl font-extrabold uppercase tracking-[-0.015em] text-carbon leading-[0.98] text-balance">
               Más de 23 Años Construyendo Confianza en el Agua y Fuera de Ruta
             </h2>
 
-            <p className="mt-5 text-base text-slate-700 leading-relaxed text-pretty">
+            <p className="mt-3 sm:mt-5 text-sm sm:text-base text-slate-700 leading-relaxed text-pretty">
               Todo comenzó con la creación de <strong className="text-carbon">Astilleros Viking</strong> en Sáenz Peña, Buenos Aires. A lo largo de más de 23 años de evolución continua, ampliamos nuestra ingeniería más allá de los semirrígidos de fabricación nacional hasta convertirnos en un ecosistema integral para la navegación, el off-road y la generación energética en toda la Argentina.
             </p>
 
-            <div className="mt-8 space-y-4">
-              {MILESTONES.map((item) => {
+            <div className="mt-5 sm:mt-8 grid grid-cols-2 lg:grid-cols-1 gap-2.5 sm:gap-4">
+              {MILESTONES.map((item, idx) => {
                 const Icon = item.icon;
                 return (
                   <div
                     key={item.title}
-                    className="p-5 rounded-2xl bg-studio-white border border-hairline flex items-start gap-4"
+                    className={`p-3.5 sm:p-5 rounded-2xl bg-studio-white border border-hairline flex flex-col sm:flex-row items-start gap-2.5 sm:gap-4 ${
+                      idx === 2 ? 'col-span-2 lg:col-span-1' : ''
+                    }`}
                   >
-                    <div className="p-2.5 rounded-xl bg-navy text-amber-signal shrink-0">
-                      <Icon className="w-5 h-5" aria-hidden="true" />
+                    <div className="p-2 sm:p-2.5 rounded-xl bg-navy text-amber-signal shrink-0">
+                      <Icon className="w-4 h-4 sm:w-5 sm:h-5" aria-hidden="true" />
                     </div>
-                    <div>
-                      <h3 className="font-display text-xl font-bold uppercase tracking-tight text-carbon">
+                    <div className="min-w-0">
+                      <h3 className="font-display text-base sm:text-xl font-bold uppercase tracking-tight text-carbon leading-tight">
                         {item.title}
                       </h3>
-                      <p className="mt-1.5 text-sm text-slate-spec leading-relaxed text-pretty">
+                      <p className="mt-1 sm:mt-1.5 text-xs sm:text-sm text-slate-spec leading-relaxed line-clamp-3 sm:line-clamp-none text-pretty">
                         {item.body}
                       </p>
                     </div>
@@ -61,7 +63,7 @@ export default function HeritageSection({ onJumpToCatalog }) {
               })}
             </div>
 
-            <div className="mt-8 flex flex-wrap items-center gap-3">
+            <div className="mt-5 sm:mt-8 flex flex-wrap items-center gap-2.5 sm:gap-3">
               <button
                 type="button"
                 onClick={() => onJumpToCatalog('Astilleros Viking')}
@@ -111,7 +113,7 @@ export default function HeritageSection({ onJumpToCatalog }) {
               </div>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="grid grid-cols-2 gap-2.5 sm:gap-4">
               <div className="relative overflow-hidden rounded-2xl bg-carbon border border-hairline aspect-[16/11]">
                 <img
                   src="https://vikinggroup.ar/wp-content/uploads/2023/10/viking-group-polaris-rzr-pro-r-ultimate-galeria-1.jpg"
